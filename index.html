@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Renuka Choudhary | AI & ML Student | Portfolio</title>
+    <meta name="description" content="Personal portfolio of Renuka Choudhary, a Computer Science Engineering student specializing in Artificial Intelligence & Machine Learning. Explorer of AI, Web Development, and UI/UX.">
+    <meta name="keywords" content="Renuka Choudhary, Portfolio, AI student, Machine Learning, Web Developer, CSE student, Acropolis Institute of Technology, Indore">
+    <meta name="author" content="Renuka Choudhary">
+    
+    <!-- Open Graph (Facebook / LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Renuka Choudhary | AI & ML Student | Portfolio">
+    <meta property="og:description" content="Explore my projects in AI/ML and Web Development. Computer Science Engineering student specializing in Artificial Intelligence & Machine Learning.">
+    
+    <!-- Favicon (Fallback standard) -->
+    <link rel="icon" type="image/jpeg" href="profile.jpg">
+    
+    <!-- Google Fonts & Icon Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Page Preloader -->
+    <div class="preloader" id="preloader-overlay">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">Loading Workspace...</div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-progress"></div>
+    </div>
+
+    <!-- Custom Alert Notifications -->
+    <div class="custom-alert" id="custom-toast-notification">
+        <i class="fa-solid fa-circle-check"></i>
+        <span class="custom-alert-text" id="toast-message">Message sent successfully!</span>
+    </div>
+
+    <!-- Background Canvas for Particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header id="site-header">
+        <div class="container">
+            <a href="#home" class="logo" id="header-logo-link">
+                <span class="logo-icon">RC</span> Renuka Choudhary
+            </a>
+            
+            <ul class="nav-menu" id="navigation-links">
+                <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+                <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+                <li><a href="#education" class="nav-link" id="nav-education">Education</a></li>
+                <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+                <li><a href="#portfolio" class="nav-link" id="nav-portfolio">Projects</a></li>
+                <li><a href="#services" class="nav-link" id="nav-services">Services</a></li>
+                <li><a href="#experience" class="nav-link" id="nav-experience">Experience</a></li>
+                <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <!-- Theme Toggle -->
+                <button class="theme-toggle-btn" id="theme-toggle-button" aria-label="Toggle theme">
+                    <i class="fa-solid fa-sun"></i>
+                    <i class="fa-solid fa-moon"></i>
+                    <div class="theme-toggle-slider"></div>
+                </button>
+                
+                <!-- Resume Download (Uses fake blob/data url fallback to trigger standard browser download UI) -->
+                <a href="#" class="btn btn-primary" id="download-resume-btn" download="Renuka_Choudhary_Resume.pdf">
+                    <i class="fa-solid fa-download"></i> Download CV
+                </a>
+
+                <!-- Hamburger menu for responsive mobile layout -->
+                <button class="hamburger" id="mobile-menu-toggle" aria-label="Open menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- 1st Fold: Home Dashboard -->
+        <section id="home">
+            <div class="container">
+                <div class="dashboard-layout">
+                    
+                    <!-- Box 1: Hero Profile Information -->
+                    <div class="dash-hero reveal-item">
+                        <div class="welcome-tag">Hi, I'm <span class="wave">👋</span></div>
+                        <h1 id="hero-heading">Renuka Choudhary</h1>
+                        <div class="roles-wrapper">
+                            <span id="typing-roles"></span><span class="roles-cursor">|</span>
+                        </div>
+                        <p class="intro-text">
+                            I am a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning. Passionate about solving real-world problems through intelligent technologies, I enjoy designing scalable software solutions, building modern web applications, and continuously exploring emerging AI innovations.
+                        </p>
+                        <div class="cta-buttons">
+                            <a href="#portfolio" class="btn btn-primary" id="hero-cta-work">
+                                View My Work <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <a href="#contact" class="btn btn-secondary" id="hero-cta-contact">
+                                Contact Me <i class="fa-solid fa-paper-plane"></i>
+                            </a>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/renuka-choudhary-07015a330" target="_blank" rel="noopener noreferrer" class="social-icon" id="hero-social-linkedin" aria-label="LinkedIn Profile">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://github.com/RenukaChoudhary25-swa" target="_blank" rel="noopener noreferrer" class="social-icon" id="hero-social-github" aria-label="GitHub Profile">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://instagram.com/renuka_choudhary_25" target="_blank" rel="noopener noreferrer" class="social-icon" id="hero-social-instagram" aria-label="Instagram Profile">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Box 2: Professional Avatar with rotating glow ring -->
+                    <div class="dash-avatar-container reveal-item">
+                        <div class="avatar-wrapper">
+                            <div class="avatar-glow-ring"></div>
+                            <div class="avatar-inner">
+                                <img src="profile.jpg" alt="Renuka Choudhary portrait" id="hero-avatar-image">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Box 3: Quick AI chips panel -->
+                    <div class="dash-features reveal-item">
+                        <div class="feature-pill">
+                            <div class="feature-pill-icon"><i class="fa-solid fa-brain"></i></div>
+                            <div class="feature-pill-info">
+                                <h4>AI & ML</h4>
+                                <p>Exploring intelligent solutions</p>
+                            </div>
+                        </div>
+                        <div class="feature-pill">
+                            <div class="feature-pill-icon"><i class="fa-solid fa-code"></i></div>
+                            <div class="feature-pill-info">
+                                <h4>Web Developer</h4>
+                                <p>Building responsive web experiences</p>
+                            </div>
+                        </div>
+                        <div class="feature-pill">
+                            <div class="feature-pill-icon"><i class="fa-solid fa-chart-line"></i></div>
+                            <div class="feature-pill-info">
+                                <h4>Problem Solver</h4>
+                                <p>Turning ideas into real-world impact</p>
+                            </div>
+                        </div>
+                        <div class="feature-pill">
+                            <div class="feature-pill-icon"><i class="fa-solid fa-rocket"></i></div>
+                            <div class="feature-pill-info">
+                                <h4>Future AI Architect</h4>
+                                <p>Dreaming. Learning. Building.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Box 4: About Me Summary panel -->
+                    <div class="glass-card dash-about reveal-item">
+                        <div class="dash-panel-header">
+                            <h3><i class="fa-solid fa-user-gear"></i> About Me</h3>
+                            <a href="#about" class="panel-more-link" id="dash-link-about">Know More <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                        <p class="dash-about-bio">
+                            I am a dedicated CSE student specializing in Artificial Intelligence and Machine Learning at Acropolis Institute of Technology.
+                        </p>
+                        <div class="dash-about-chips">
+                            <span class="chip"><i class="fa-solid fa-circle-check"></i> Solving Problems</span>
+                            <span class="chip"><i class="fa-solid fa-circle-check"></i> Scalable Systems</span>
+                            <span class="chip"><i class="fa-solid fa-circle-check"></i> Tech Innovation</span>
+                            <span class="chip"><i class="fa-solid fa-circle-check"></i> Data-Driven Decisions</span>
+                            <span class="chip"><i class="fa-solid fa-circle-check"></i> Ethical AI</span>
+                        </div>
+                    </div>
+
+                    <!-- Box 5: Education summary panel -->
+                    <div class="glass-card dash-education reveal-item">
+                        <div class="dash-panel-header">
+                            <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                            <a href="#education" class="panel-more-link" id="dash-link-education">View More <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                        <div class="dash-edu-timeline">
+                            <div class="dash-edu-card">
+                                <h4>B.Tech in Computer Science</h4>
+                                <p class="dash-edu-meta">Acropolis Institute of Technology</p>
+                                <div class="dash-edu-stats">
+                                    <span class="dash-edu-stat-item"><i class="fa-solid fa-calendar-days"></i> 2024 – 2028</span>
+                                    <span class="dash-edu-stat-item gpa-badge"><i class="fa-solid fa-star"></i> CGPA: 7.39</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Box 6: Experience & Achievements summary panel -->
+                    <div class="glass-card dash-experience reveal-item">
+                        <div class="dash-panel-header">
+                            <h3><i class="fa-solid fa-star"></i> Experience & Events</h3>
+                            <a href="#experience" class="panel-more-link" id="dash-link-experience">View All <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                        <div class="dash-exp-list">
+                            <div class="dash-exp-item">
+                                <div class="dash-exp-left">
+                                    <div class="dash-exp-icon"><i class="fa-solid fa-briefcase"></i></div>
+                                    <div class="dash-exp-details">
+                                        <h4>Freelance Web Developer</h4>
+                                        <p>Self-employed</p>
+                                    </div>
+                                </div>
+                                <div class="dash-exp-right">2025 - Pres.</div>
+                            </div>
+                            <div class="dash-exp-item">
+                                <div class="dash-exp-left">
+                                    <div class="dash-exp-icon"><i class="fa-solid fa-trophy"></i></div>
+                                    <div class="dash-exp-details">
+                                        <h4>Kriyeta Hackathon</h4>
+                                        <p>Collaborative Dev</p>
+                                    </div>
+                                </div>
+                                <div class="dash-exp-right">Participant</div>
+                            </div>
+                            <div class="dash-exp-item">
+                                <div class="dash-exp-left">
+                                    <div class="dash-exp-icon"><i class="fa-solid fa-trophy"></i></div>
+                                    <div class="dash-exp-details">
+                                        <h4>Prayatna Hackathon</h4>
+                                        <p>Team Hackathon</p>
+                                    </div>
+                                </div>
+                                <div class="dash-exp-right">Participant</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Box 7: Skills scrolling ticker panel -->
+                    <div class="glass-card dash-skills-slider-box reveal-item">
+                        <div class="dash-panel-header">
+                            <h3><i class="fa-solid fa-laptop-code"></i> Skills Registry</h3>
+                            <a href="#skills" class="panel-more-link" id="dash-link-skills">View All Skills <i class="fa-solid fa-arrow-trend-up"></i></a>
+                        </div>
+                        <div class="skills-ticker-container">
+                            <div class="skills-ticker">
+                                <!-- Group 1 (First Set) -->
+                                <div class="ticker-item"><i class="fa-solid fa-square-rss" style="color:#007acc"></i> C++</div>
+                                <div class="ticker-item"><i class="fa-brands fa-java" style="color:#f89820"></i> Java</div>
+                                <div class="ticker-item"><i class="fa-brands fa-python" style="color:#3776ab"></i> Python</div>
+                                <div class="ticker-item"><i class="fa-brands fa-js" style="color:#f7df1e"></i> JavaScript</div>
+                                <div class="ticker-item"><i class="fa-brands fa-react" style="color:#61dafb"></i> React.js</div>
+                                <div class="ticker-item"><i class="fa-brands fa-node-js" style="color:#339933"></i> Node.js</div>
+                                <div class="ticker-item"><i class="fa-solid fa-microchip" style="color:#ff6f00"></i> TensorFlow</div>
+                                <div class="ticker-item"><i class="fa-solid fa-database" style="color:#00758f"></i> MySQL</div>
+                                <div class="ticker-item"><i class="fa-solid fa-leaf" style="color:#47a248"></i> MongoDB</div>
+                                <div class="ticker-item"><i class="fa-brands fa-git-alt" style="color:#f05032"></i> Git & GitHub</div>
+                                <div class="ticker-item"><i class="fa-brands fa-figma" style="color:#f24e1e"></i> Figma</div>
+                                <div class="ticker-item"><i class="fa-solid fa-comments" style="color:#a855f7"></i> Problem Solving</div>
+                                
+                                <!-- Group 2 (Duplicate for Seamless Ticker Scrolling loop) -->
+                                <div class="ticker-item"><i class="fa-solid fa-square-rss" style="color:#007acc"></i> C++</div>
+                                <div class="ticker-item"><i class="fa-brands fa-java" style="color:#f89820"></i> Java</div>
+                                <div class="ticker-item"><i class="fa-brands fa-python" style="color:#3776ab"></i> Python</div>
+                                <div class="ticker-item"><i class="fa-brands fa-js" style="color:#f7df1e"></i> JavaScript</div>
+                                <div class="ticker-item"><i class="fa-brands fa-react" style="color:#61dafb"></i> React.js</div>
+                                <div class="ticker-item"><i class="fa-brands fa-node-js" style="color:#339933"></i> Node.js</div>
+                                <div class="ticker-item"><i class="fa-solid fa-microchip" style="color:#ff6f00"></i> TensorFlow</div>
+                                <div class="ticker-item"><i class="fa-solid fa-database" style="color:#00758f"></i> MySQL</div>
+                                <div class="ticker-item"><i class="fa-solid fa-leaf" style="color:#47a248"></i> MongoDB</div>
+                                <div class="ticker-item"><i class="fa-brands fa-git-alt" style="color:#f05032"></i> Git & GitHub</div>
+                                <div class="ticker-item"><i class="fa-brands fa-figma" style="color:#f24e1e"></i> Figma</div>
+                                <div class="ticker-item"><i class="fa-solid fa-comments" style="color:#a855f7"></i> Problem Solving</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Box 8: Services mini view -->
+                    <div class="glass-card dash-services reveal-item">
+                        <div class="dash-panel-header">
+                            <h3><i class="fa-solid fa-cubes"></i> Services</h3>
+                            <a href="#services" class="panel-more-link" id="dash-link-services">All Services <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                        <div class="services-grid-mini">
+                            <div class="service-card-mini">
+                                <i class="fa-solid fa-crop-simple"></i>
+                                <h4>UI/UX</h4>
+                                <p>Interface design</p>
+                            </div>
+                            <div class="service-card-mini">
+                                <i class="fa-solid fa-display"></i>
+                                <h4>Web Dev</h4>
+                                <p>Modern layouts</p>
+                            </div>
+                            <div class="service-card-mini">
+                                <i class="fa-solid fa-robot"></i>
+                                <h4>AI Chatbots</h4>
+                                <p>Automated bots</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Box 9: Connect/Contact summary panel -->
+                    <div class="glass-card dash-connect reveal-item">
+                        <div class="dash-panel-header">
+                            <h3><i class="fa-solid fa-paper-plane"></i> Let's Connect!</h3>
+                            <a href="#contact" class="panel-more-link" id="dash-link-contact">Contact Page <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                        <div class="connect-layout-mini">
+                            <div class="connect-info-mini">
+                                <div class="connect-info-item">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <span>renuswa25@gmail.com</span>
+                                </div>
+                                <div class="connect-info-item">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <span>+91 8602021075</span>
+                                </div>
+                                <div class="connect-info-item">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <span>Indore, MP, India</span>
+                                </div>
+                            </div>
+                            
+                            <div class="connect-graphics-mini">
+                                <div class="envelope-gradient-wrapper">
+                                    <i class="fa-solid fa-envelope-open-text"></i>
+                                </div>
+                                <i class="fa-solid fa-paper-plane envelope-paper-plane"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed About Section -->
+        <section id="about" class="detailed-section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-item">
+                    <span class="section-tag">Overview</span>
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">A glimpse into my core philosophies, drives, and engineering goals.</p>
+                </div>
+                
+                <div class="about-detailed-grid">
+                    <div class="about-detailed-text reveal-item">
+                        <h3>My Journey</h3>
+                        <p>
+                            I am currently pursuing my B.Tech in Computer Science Engineering with a specialization in Artificial Intelligence and Machine Learning at Acropolis Institute of Technology. I have built a solid academic baseline combined with hands-on project creation, which has enabled me to bridge abstract formulas with real-world applications.
+                        </p>
+                        <p>
+                            I enjoy learning modern frameworks and testing my limits in developer hackathons. I aim to create codebases that are performant, readable, and serve a real community purpose. Ethical, data-driven system development forms the core of my current pursuits.
+                        </p>
+                        
+                        <h3>Career Goals</h3>
+                        <div class="dash-exp-list">
+                            <div class="dash-exp-item">
+                                <div class="dash-exp-left">
+                                    <div class="dash-exp-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                                    <div class="dash-exp-details">
+                                        <h4>Deploy Production Intelligent Systems</h4>
+                                        <p>Secure an AI/ML developer role centered on building production-ready architectures.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dash-exp-item">
+                                <div class="dash-exp-left">
+                                    <div class="dash-exp-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                                    <div class="dash-exp-details">
+                                        <h4>Ethical AI Architect</h4>
+                                        <p>Design fair, scalable, and secure systems to solve enterprise obstacles.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dash-exp-item">
+                                <div class="dash-exp-left">
+                                    <div class="dash-exp-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                                    <div class="dash-exp-details">
+                                        <h4>Generative AI Engineering</h4>
+                                        <p>Master LLM fine-tuning, prompt design, and retrieval-augmented generation pipelines.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-highlights reveal-item">
+                        <h3>Personal Highlights</h3>
+                        <div class="about-highlights-grid">
+                            <div class="highlight-box">
+                                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                                <h4>Curious Learner</h4>
+                                <p>Constantly checking tech documentations to adopt modern libraries quickly.</p>
+                            </div>
+                            <div class="highlight-box">
+                                <i class="fa-solid fa-gears"></i>
+                                <h4>Analytical Thinker</h4>
+                                <p>Breaking large engineering issues down to discrete code blocks logic.</p>
+                            </div>
+                            <div class="highlight-box">
+                                <i class="fa-solid fa-people-group"></i>
+                                <h4>Team Player</h4>
+                                <p>Engaging actively in collaborative Git flows and scrum-like operations.</p>
+                            </div>
+                            <div class="highlight-box">
+                                <i class="fa-solid fa-bolt"></i>
+                                <h4>Fast Learner</h4>
+                                <p>Rapidly acquiring concepts under constraints and deploying working components.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Education Section -->
+        <section id="education" class="detailed-section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-item">
+                    <span class="section-tag">Learning Path</span>
+                    <h2 class="section-title">Education</h2>
+                    <p class="section-subtitle">Academic benchmarks shaping my foundational concepts in computer science.</p>
+                </div>
+                
+                <div class="edu-detailed-timeline reveal-item">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 style="margin-bottom:0.5rem;">B.Tech in Computer Science Engineering (Artificial Intelligence & Machine Learning)</h3>
+                            <p style="color: var(--accent-cyan); font-weight:600; margin-bottom: 1rem; font-size: 0.95rem;">Acropolis Institute of Technology, Indore</p>
+                            <p style="color: var(--color-text-secondary); font-size: 0.9rem; margin-bottom:1.5rem; line-height: 1.7;">
+                                Specialized curriculum covering Data Structures and Algorithms, Database Management Systems, Neural Networks, Supervised/Unsupervised Learning, and Web Technologies. Part of active hackathon squads.
+                            </p>
+                            <div class="dash-edu-stats" style="max-width: 400px; justify-content: flex-start; gap: 1rem;">
+                                <span class="dash-edu-stat-item"><i class="fa-solid fa-calendar-days"></i> Expected: 2028</span>
+                                <span class="dash-edu-stat-item gpa-badge"><i class="fa-solid fa-star"></i> Current CGPA: 7.39</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Experience & Hackathons Section -->
+        <section id="experience" class="detailed-section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-item">
+                    <span class="section-tag">Achievements & Roles</span>
+                    <h2 class="section-title">Experience & Hackathons</h2>
+                    <p class="section-subtitle">Practical applications of developer skills and collaborative hackathon work.</p>
+                </div>
+                
+                <div class="exp-hack-grid">
+                    <!-- Freelance Experience -->
+                    <div class="reveal-item">
+                        <h3 style="font-size:1.35rem; margin-bottom:1.5rem;"><i class="fa-solid fa-briefcase" style="color: var(--accent-blue); margin-right:0.5rem;"></i> Freelance Work</h3>
+                        
+                        <div class="experience-list-detailed">
+                            <div class="experience-card">
+                                <div class="experience-header">
+                                    <div class="experience-title">
+                                        <h3>Freelance Web Developer</h3>
+                                        <p>Self-employed</p>
+                                    </div>
+                                    <div class="experience-date">2025 – Present</div>
+                                </div>
+                                <ul>
+                                    <li>Designed responsive portfolio websites with sleek, modern UI designs for professional profiles.</li>
+                                    <li>Built engaging, fast-loading landing pages utilizing modular HTML, CSS, and interactive JavaScript.</li>
+                                    <li>Optimized existing user interfaces to ensure accessibility and cross-device display responsiveness.</li>
+                                    <li>Refined codebase structures to boost SEO page loading speeds and accessibility marks.</li>
+                                    <li>Collaborated with clients to translate business rules into robust clean layouts.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Hackathons and Workshops -->
+                    <div class="reveal-item">
+                        <h3 style="font-size:1.35rem; margin-bottom:1.5rem;"><i class="fa-solid fa-trophy" style="color: var(--accent-purple); margin-right:0.5rem;"></i> Hackathons & Events</h3>
+                        
+                        <div class="hackathons-grid-detailed">
+                            <div class="hackathon-card">
+                                <div class="hackathon-icon"><i class="fa-solid fa-users-gear"></i></div>
+                                <div class="hackathon-info">
+                                    <h3>Kriyeta Hackathon</h3>
+                                    <p>Participated in a collaborative web development hackathon focused on innovative problem solving, fast coding iteration, and teamwork under time constraints.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="hackathon-card">
+                                <div class="hackathon-icon"><i class="fa-solid fa-people-group"></i></div>
+                                <div class="hackathon-info">
+                                    <h3>Prayatna Hackathon</h3>
+                                    <p>Collaborated with peer engineers to formulate web-based utilities tackling localized issues. Gained invaluable experience in Git merge conflict resolution and prompt communication.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="hackathon-card">
+                                <div class="hackathon-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                                <div class="hackathon-info">
+                                    <h3>Google Gemini AI Workshop</h3>
+                                    <p>Attended a detailed workshop covering Generative AI principles, system prompt engineering, API calling protocols, and building intelligent web helpers.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Skills Section -->
+        <section id="skills" class="detailed-section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-item">
+                    <span class="section-tag">Core Capabilities</span>
+                    <h2 class="section-title">My Skills</h2>
+                    <p class="section-subtitle">Technical proficiencies, libraries, and analytical assets in my toolkit.</p>
+                </div>
+                
+                <div class="skills-detailed-wrapper">
+                    <!-- Languages -->
+                    <div class="skills-category-card reveal-item">
+                        <h3><i class="fa-solid fa-code"></i> Programming</h3>
+                        <div class="skills-list-detailed">
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C++</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-percentage="80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Java</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-percentage="75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-percentage="85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">JavaScript</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-percentage="75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Web Development & Databases -->
+                    <div class="skills-category-card reveal-item">
+                        <h3><i class="fa-solid fa-server"></i> Web & Databases</h3>
+                        <div class="skills-list-detailed">
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML & CSS</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-percentage="90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">React.js</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-percentage="70%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Node.js</span>
+                                    <span class="skill-percentage">65%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-percentage="65%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">MySQL & MongoDB</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-percentage="75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- AI/ML & Developer Tools -->
+                    <div class="skills-category-card reveal-item">
+                        <h3><i class="fa-solid fa-microchip"></i> AI & Dev Tools</h3>
+                        <div class="skills-list-detailed">
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">TensorFlow & Scikit-learn</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-percentage="70%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">OpenCV</span>
+                                    <span class="skill-percentage">65%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-percentage="65%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Git & GitHub</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-percentage="80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Figma & VS Code</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-percentage="80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Portfolio/Projects Section -->
+        <section id="portfolio" class="detailed-section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-item">
+                    <span class="section-tag">Showcase</span>
+                    <h2 class="section-title">My Projects</h2>
+                    <p class="section-subtitle">A collection of developer tasks and student engineering projects.</p>
+                </div>
+                
+                <!-- Project Filters -->
+                <div class="portfolio-filter-buttons reveal-item">
+                    <button class="filter-btn active" data-filter="all" id="filter-all-projects">All Work</button>
+                    <button class="filter-btn" data-filter="web" id="filter-web-projects">Web Dev</button>
+                    <button class="filter-btn" data-filter="ai" id="filter-ai-projects">AI & ML</button>
+                    <button class="filter-btn" data-filter="utility" id="filter-utility-projects">Utilities</button>
+                </div>
+                
+                <!-- Projects Grid -->
+                <div class="portfolio-grid">
+                    
+                    <!-- Project 1 -->
+                    <div class="project-card reveal-item" data-category="web">
+                        <div class="project-image">
+                            <!-- Clean SVG Gradient placeholder as image asset since it's pre-rendered -->
+                            <svg width="100%" height="100%" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#0c0b24"/>
+                                        <stop offset="50%" stop-color="#a855f7"/>
+                                        <stop offset="100%" stop-color="#06b6d4"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="100%" height="100%" fill="url(#g1)"/>
+                                <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="bold" font-size="22">Personal Portfolio</text>
+                                <text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="sans-serif" font-size="12">Modern Responsive Hub</text>
+                            </svg>
+                            <div class="project-image-overlay">
+                                <a href="https://github.com/RenukaChoudhary25-swa" target="_blank" rel="noopener noreferrer" class="overlay-link" aria-label="View Source Code"><i class="fa-brands fa-github"></i></a>
+                                <a href="#home" class="overlay-link" aria-label="View Live Project"><i class="fa-solid fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-details-box">
+                            <div class="project-tags">
+                                <span class="project-tag">HTML5</span>
+                                <span class="project-tag">CSS3</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                            <h3>Portfolio Website</h3>
+                            <p>Premium responsive portfolio website with scroll reveal effects, animated typography, dashboard overview, and a dark/light mode toggle system.</p>
+                            <div class="project-actions">
+                                <a href="#home" class="project-btn" id="demo-portfolio"><i class="fa-solid fa-play"></i> Live Demo</a>
+                                <a href="https://github.com/RenukaChoudhary25-swa" target="_blank" rel="noopener noreferrer" class="project-btn" id="github-portfolio"><i class="fa-brands fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="project-card reveal-item" data-category="web">
+                        <div class="project-image">
+                            <svg width="100%" height="100%" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#050515"/>
+                                        <stop offset="50%" stop-color="#3b82f6"/>
+                                        <stop offset="100%" stop-color="#a855f7"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="100%" height="100%" fill="url(#g2)"/>
+                                <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="bold" font-size="22">Student Management</text>
+                                <text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="sans-serif" font-size="12">CRUD Administration Panel</text>
+                            </svg>
+                            <div class="project-image-overlay">
+                                <a href="https://github.com/RenukaChoudhary25-swa" target="_blank" rel="noopener noreferrer" class="overlay-link" aria-label="View Source Code"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="overlay-link" aria-label="View Live Project"><i class="fa-solid fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-details-box">
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">JavaScript</span>
+                                <span class="project-tag">MySQL</span>
+                            </div>
+                            <h3>Student Management System</h3>
+                            <p>A basic CRUD administration system to organize academic records. Enables registry additions, grades editing, searching databases, and basic dashboard metrics visualization.</p>
+                            <div class="project-actions">
+                                <a href="#" class="project-btn" id="demo-student"><i class="fa-solid fa-play"></i> Live Demo</a>
+                                <a href="https://github.com/RenukaChoudhary25-swa" target="_blank" rel="noopener noreferrer" class="project-btn" id="github-student"><i class="fa-brands fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="project-card reveal-item" data-category="utility">
+                        <div class="project-image">
+                            <svg width="100%" height="100%" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#080710"/>
+                                        <stop offset="50%" stop-color="#06b6d4"/>
+                                        <stop offset="100%" stop-color="#3b82f6"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="100%" height="100%" fill="url(#g3)"/>
+                                <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="bold" font-size="22">To-Do Application</text>
+                                <text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="sans-serif" font-size="12">Local Storage Task Manager</text>
+                            </svg>
+                            <div class="project-image-overlay">
+                                <a href="https://github.com/RenukaChoudhary25-swa" target="_blank" rel="noopener noreferrer" class="overlay-link" aria-label="View Source Code"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="overlay-link" aria-label="View Live Project"><i class="fa-solid fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-details-box">
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                            <h3>To-Do List App</h3>
+                            <p>A responsive productivity application that stores user tasks locally inside browser storage. Features custom categories sorting, deadline tags, and complete check animations.</p>
+                            <div class="project-actions">
+                                <a href="#" class="project-btn" id="demo-todo"><i class="fa-solid fa-play"></i> Live Demo</a>
+                                <a href="https://github.com/RenukaChoudhary25-swa" target="_blank" rel="noopener noreferrer" class="project-btn" id="github-todo"><i class="fa-brands fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 4 -->
+                    <div class="project-card reveal-item" data-category="ai">
+                        <div class="project-image">
+                            <svg width="100%" height="100%" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#0c0b24"/>
+                                        <stop offset="50%" stop-color="#ec4899"/>
+                                        <stop offset="100%" stop-color="#a855f7"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="100%" height="100%" fill="url(#g4)"/>
+                                <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="bold" font-size="22">Weather Forecaster</text>
+                                <text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="sans-serif" font-size="12">Public REST API integration</text>
+                            </svg>
+                            <div class="project-image-overlay">
+                                <a href="https://github.com/RenukaChoudhary25-swa" target="_blank" rel="noopener noreferrer" class="overlay-link" aria-label="View Source Code"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="overlay-link" aria-label="View Live Project"><i class="fa-solid fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-details-box">
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">JS</span>
+                                <span class="project-tag">OpenWeather API</span>
+                            </div>
+                            <h3>Weather Forecasting App</h3>
+                            <p>Real-time weather forecaster connected to OpenWeather Rest API. Provides windspeeds, atmospheric pressures, local temperatures, and dynamic background weather graphics.</p>
+                            <div class="project-actions">
+                                <a href="#" class="project-btn" id="demo-weather"><i class="fa-solid fa-play"></i> Live Demo</a>
+                                <a href="https://github.com/RenukaChoudhary25-swa" target="_blank" rel="noopener noreferrer" class="project-btn" id="github-weather"><i class="fa-brands fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 5 -->
+                    <div class="project-card reveal-item" data-category="utility">
+                        <div class="project-image">
+                            <svg width="100%" height="100%" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="g5" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#050515"/>
+                                        <stop offset="50%" stop-color="#06b6d4"/>
+                                        <stop offset="100%" stop-color="#a855f7"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="100%" height="100%" fill="url(#g5)"/>
+                                <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="bold" font-size="22">Interactive Calculator</text>
+                                <text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="sans-serif" font-size="12">Mathematical Utility App</text>
+                            </svg>
+                            <div class="project-image-overlay">
+                                <a href="https://github.com/RenukaChoudhary25-swa" target="_blank" rel="noopener noreferrer" class="overlay-link" aria-label="View Source Code"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="overlay-link" aria-label="View Live Project"><i class="fa-solid fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-details-box">
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                            <h3>Calculator Application</h3>
+                            <p>An interactive, glassmorphic calculator with calculation logs, responsive key click animations, memory registers, and custom styling overrides.</p>
+                            <div class="project-actions">
+                                <a href="#" class="project-btn" id="demo-calculator"><i class="fa-solid fa-play"></i> Live Demo</a>
+                                <a href="https://github.com/RenukaChoudhary25-swa" target="_blank" rel="noopener noreferrer" class="project-btn" id="github-calculator"><i class="fa-brands fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Services Section -->
+        <section id="services" class="detailed-section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-item">
+                    <span class="section-tag">What I Offer</span>
+                    <h2 class="section-title">Services</h2>
+                    <p class="section-subtitle">Professional digital services tailored for startups, small groups, and students.</p>
+                </div>
+                
+                <div class="services-grid-detailed">
+                    <!-- Service 1 -->
+                    <div class="service-card-detailed reveal-item">
+                        <div class="service-icon-box"><i class="fa-solid fa-crop-simple"></i></div>
+                        <h3>UI/UX Design</h3>
+                        <p>Designing modern, intuitive, and visually arresting user interfaces in Figma. Translating wireframes into high-fidelity interaction mockups that drive client retention.</p>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="service-card-detailed reveal-item">
+                        <div class="service-icon-box"><i class="fa-solid fa-display"></i></div>
+                        <h3>Portfolio Development</h3>
+                        <p>Creating lightning-fast personal portfolio websites for students, developers, and designers. Custom-tailored layout animations, and dark/light modes.</p>
+                    </div>
+                    
+                    <!-- Service 3 -->
+                    <div class="service-card-detailed reveal-item">
+                        <div class="service-icon-box"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h3>Responsive Web Design</h3>
+                        <p>Developing layouts that adjust seamlessly across mobile phones, tablets, laptops, and ultra-wide screens. Using grid alignment and modular css rules.</p>
+                    </div>
+                    
+                    <!-- Service 4 -->
+                    <div class="service-card-detailed reveal-item">
+                        <div class="service-icon-box"><i class="fa-solid fa-circle-nodes"></i></div>
+                        <h3>API Integration</h3>
+                        <p>Plugging third-party RESTful APIs (such as OpenWeather, Stripe, or Maps) to expand local website application utilities and user functionality.</p>
+                    </div>
+                    
+                    <!-- Service 5 -->
+                    <div class="service-card-detailed reveal-item">
+                        <div class="service-icon-box"><i class="fa-solid fa-robot"></i></div>
+                        <h3>AI Chatbot Development</h3>
+                        <p>Assembling intelligent web assistant bots. Integrating Gemini/ChatGPT API endpoints, prompt context tuning, and responsive chat bubble interfaces.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="detailed-section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-item">
+                    <span class="section-tag">Milestones</span>
+                    <h2 class="section-title">Achievements</h2>
+                    <p class="section-subtitle">A collection of academic and engineering milestones accomplished along my path.</p>
+                </div>
+                
+                <div class="achievements-grid">
+                    <div class="achievement-card reveal-item">
+                        <div class="achievement-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Kriyeta Hackathon</h3>
+                        <p>Engaged in a 24-hour sprint crafting developer portal solutions.</p>
+                    </div>
+                    <div class="achievement-card reveal-item">
+                        <div class="achievement-icon"><i class="fa-solid fa-people-group"></i></div>
+                        <h3>Prayatna Hackathon</h3>
+                        <p>Collaborative coding to deploy city utility landing portals.</p>
+                    </div>
+                    <div class="achievement-card reveal-item">
+                        <div class="achievement-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3>Gemini AI Workshop</h3>
+                        <p>Acquired certified credentials in LLM context tuning & system prompts.</p>
+                    </div>
+                    <div class="achievement-card reveal-item">
+                        <div class="achievement-icon"><i class="fa-solid fa-book-open-reader"></i></div>
+                        <h3>Active AI Explorer</h3>
+                        <p>Deep-diving into neural weights concepts and front-end stacks daily.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Contact Section -->
+        <section id="contact" class="detailed-section">
+            <div class="container">
+                <div class="section-title-wrapper reveal-item">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <p class="section-subtitle">Let's discuss freelance opportunities, project internships, or technical collaborations.</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Info Card -->
+                    <div class="contact-info-card reveal-item">
+                        <div class="contact-info-group">
+                            <h3>Contact Information</h3>
+                            <div class="contact-details-list">
+                                <div class="contact-detail-item">
+                                    <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                    <div class="contact-detail-text">
+                                        <h4>Email</h4>
+                                        <p><a href="mailto:renuswa25@gmail.com" id="contact-email-link">renuswa25@gmail.com</a></p>
+                                    </div>
+                                </div>
+                                <div class="contact-detail-item">
+                                    <div class="contact-detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                    <div class="contact-detail-text">
+                                        <h4>Phone</h4>
+                                        <p><a href="tel:+918602021075" id="contact-phone-link">+91 8602021075</a></p>
+                                    </div>
+                                </div>
+                                <div class="contact-detail-item">
+                                    <div class="contact-detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                    <div class="contact-detail-text">
+                                        <h4>Location</h4>
+                                        <p>Indore, Madhya Pradesh, India</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-social-group">
+                            <h4>Connect Socially</h4>
+                            <div class="contact-social-icons">
+                                <a href="https://www.linkedin.com/in/renuka-choudhary-07015a330" target="_blank" rel="noopener noreferrer" class="social-icon" id="contact-social-linkedin" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="https://github.com/RenukaChoudhary25-swa" target="_blank" rel="noopener noreferrer" class="social-icon" id="contact-social-github" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+                                <a href="https://instagram.com/renuka_choudhary_25" target="_blank" rel="noopener noreferrer" class="social-icon" id="contact-social-instagram" aria-label="Instagram Profile"><i class="fa-brands fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-container reveal-item">
+                        <form class="contact-form" id="portfolio-contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" class="form-control" placeholder="Enter your full name" required>
+                                <span class="form-validation-error" id="name-validation-error">Please enter your name.</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <input type="email" id="form-email" class="form-control" placeholder="Enter your email address" required>
+                                <span class="form-validation-error" id="email-validation-error">Please enter a valid email address.</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" class="form-control" placeholder="How can I help you?">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" class="form-control" placeholder="Write your message here..." required></textarea>
+                                <span class="form-validation-error" id="message-validation-error">Please enter a message.</span>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary form-submit-btn" id="submit-contact-form">
+                                Send Message <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <!-- Google Maps Placeholder Container -->
+                    <div class="map-container reveal-item">
+                        <div class="map-placeholder">
+                            <i class="fa-solid fa-earth-asia"></i>
+                            <h3>Indore, Madhya Pradesh, India</h3>
+                            <p>Acropolis Institute of Technology district area. Active in tech hacks and campus events.</p>
+                            <a href="https://maps.google.com/?q=Indore,+Madhya+Pradesh,+India" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="open-external-google-maps-btn">
+                                Open In Google Maps <i class="fa-solid fa-map-location-dot"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-layout">
+                <div class="footer-info">
+                    <h2>Renuka Choudhary</h2>
+                    <p style="color: var(--accent-cyan); font-weight:600; font-size: 0.85rem; margin-bottom: 0.75rem;">Computer Science Engineering (AI & ML)</p>
+                    <p>"Building intelligent solutions for tomorrow."</p>
+                    <div class="contact-social-icons">
+                        <a href="https://www.linkedin.com/in/renuka-choudhary-07015a330" target="_blank" rel="noopener noreferrer" class="social-icon" id="footer-social-linkedin" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/RenukaChoudhary25-swa" target="_blank" rel="noopener noreferrer" class="social-icon" id="footer-social-github" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://instagram.com/renuka_choudhary_25" target="_blank" rel="noopener noreferrer" class="social-icon" id="footer-social-instagram" aria-label="Instagram Profile"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h3>Information</h3>
+                    <ul class="footer-links">
+                        <li><a href="#portfolio">Portfolio Projects</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#experience">Experience & Events</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <span>&copy; 2026 Renuka Choudhary. All Rights Reserved.</span>
+                <a href="#home" class="back-to-top" id="footer-back-to-top">
+                    Back to Top <i class="fa-solid fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll-to-top Button -->
+    <button class="scroll-to-top-btn" id="scroll-to-top-button" aria-label="Scroll back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Project Script -->
+    <script src="script.js"></script>
+</body>
+</html>
